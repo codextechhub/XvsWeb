@@ -14,7 +14,7 @@ These instructions use `info@codexng.com`, the contact address currently display
 | --- | --- |
 | To Email | `info@codexng.com` |
 | Subject | `XVS contact: {{reason}} from {{name}}` |
-| From Name | `XVS Website \| CodeX` |
+| From Name | `XVS Website \| Code X` |
 | From Email | Use the default address of your connected email service |
 | Reply To | `{{email}}` |
 | CC / BCC | Leave empty unless additional recipients are needed |
@@ -35,7 +35,7 @@ Create another template named `XVS Demo Request`, with these settings:
 | --- | --- |
 | To Email | `info@codexng.com` |
 | Subject | `XVS demo request from {{name}} - {{organization}}` |
-| From Name | `XVS Website \| CodeX` |
+| From Name | `XVS Website \| Code X` |
 | From Email | Use the default address of your connected email service |
 | Reply To | `{{email}}` |
 | CC / BCC | Leave empty unless additional recipients are needed |

@@ -3,7 +3,7 @@
  * browser: Android's `assetlinks.json` and iPhone's `apple-app-site-association`.
  *
  * Both are generated at build time from environment variables, because the
- * values they carry (the signing certificate fingerprints and CodeX's Apple Team
+ * values they carry (the signing certificate fingerprints and Code X's Apple Team
  * ID) belong to the stores and are not committed. A file is produced only when
  * its inputs are set, so a build with none of them publishes neither file.
  *
@@ -36,7 +36,7 @@ export interface AppLinksConfig {
   parentSha256: string[];
   /** SHA-256 signing certificate fingerprints of XVS Student. */
   studentSha256: string[];
-  /** CodeX's Apple Team ID. Empty or absent means no iOS file. */
+  /** Code X's Apple Team ID. Empty or absent means no iOS file. */
   appleTeamId?: string;
 }
 
