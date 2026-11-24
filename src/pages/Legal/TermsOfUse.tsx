@@ -14,7 +14,7 @@ export default function TermsOfUse() {
     <div className="legal-doc">
       <h2>1. These terms</h2>
       <p>
-        These terms apply to everyone who uses XVS: a school's staff, pupils and parents, and Code X staff. By
+        These terms apply to everyone who uses XVS: a school's staff, pupils and parents. By
         activating your account you agree to them. A school's use of XVS is also covered by its own agreement with Code
         X Limited; where that agreement and these terms differ, the school's agreement wins.
       </p>
@@ -22,8 +22,8 @@ export default function TermsOfUse() {
       <h2>2. Your account</h2>
       <ul>
         <li>
-          Your school, or Code X for its own staff, creates your account and sends you an invitation. Only the person
-          invited may activate and use it.
+          Your school creates your account and sends you an invitation. Only the person invited may activate and use
+          it.
         </li>
         <li>
           Keep your password, your authenticator app and your backup codes to yourself. Tell your school at once if you
