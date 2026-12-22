@@ -16,7 +16,7 @@ export const NAV_LINKS = [
 export const DEMO_LINK = { label: "Book a demo", href: "/contact" };
 
 export const COMPANY = {
-  name: "CodeX Technologies",
+  name: "Code X",
   email: "info@codexng.com",
   city: "Lagos, Nigeria",
   responseTime: "Within one business day",
@@ -62,6 +62,7 @@ export const FOOTER_COLUMNS = [
     links: [
       { label: "Privacy", href: "/privacy" },
       { label: "Terms", href: "/terms" },
+      { label: "Delete your account", href: "/account/delete" },
     ],
   },
 ];

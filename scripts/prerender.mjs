@@ -4,7 +4,7 @@
  * real content:
  *
  *   dist/index.html, services/index.html, about/index.html, contact/index.html,
- *   privacy/index.html, terms/index.html, 404.html
+ *   privacy/index.html, terms/index.html, account/delete/index.html, 404.html
  *                            each with its own title, description, canonical
  *                            link, share preview and Google structured data
  *   dist/services/<id>/index.html  one page per service, named for how schools search for it
@@ -35,8 +35,8 @@ const SITE_URL = (process.env.SITE_URL || hostUrl || FALLBACK_URL).replace(/\/+$
 // On Render the host's address is the onrender.com one: set SITE_URL to your own domain.
 if (!process.env.SITE_URL) console.warn(`prerender: SITE_URL is not set, using ${SITE_URL}`);
 
-// ✏️ Pages kept out of search results. Take privacy and terms out once they are published.
-const NOINDEX = new Set(["notFound", "privacy", "terms"]);
+// ✏️ Pages kept out of search results.
+const NOINDEX = new Set(["notFound"]);
 
 const { render, PAGE_META, SHARE_IMAGE, COMPANY, SOCIAL_LINKS, FAQ, SERVICE_GROUPS, ALL_SERVICES, serviceMeta } = await import(
   pathToFileURL(SSR).href
@@ -240,7 +240,7 @@ Contact: ${COMPANY.email}. Book a demo: ${abs("/contact")}
 
 - [Home](${abs("/")}): what XVS is and who it is for
 - [Services](${abs("/services")}): all ${ALL_SERVICES.length} services in ${SERVICE_GROUPS.length} groups
-- [About](${abs("/about")}): why CodeX built XVS
+- [About](${abs("/about")}): why Code X built XVS
 - [Book a demo](${abs("/contact")})
 
 ## Services

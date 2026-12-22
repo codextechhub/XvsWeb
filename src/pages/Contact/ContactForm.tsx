@@ -1,5 +1,6 @@
 import { useState, type ChangeEvent, type CSSProperties, type FormEvent } from "react";
 import { track } from "../../lib/analytics";
+import { addDemoLead } from "../../lib/crm";
 import { sendContactEmail } from "../../lib/emailjs";
 import { COMPANY } from "../../components/navigation";
 import { ArrowIcon, Icon } from "../../components/shared/icons";
@@ -80,6 +81,7 @@ export default function ContactForm() {
     setStatus("sending");
     try {
       await sendContactEmail({ ...values, name: `${values.firstName} ${values.lastName}`.trim() });
+      if (values.reason === "Demo") void addDemoLead({ ...values, company: values.organization });
       setStatus("sent");
       track("Demo request sent", { reason: values.reason });
     } catch (error) {

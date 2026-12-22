@@ -38,7 +38,7 @@ src/
     Services/    ServicesPage.tsx · content.ts · services.css · sections/
     About/       AboutPage.tsx · content.ts · about.css · sections/
     Contact/     ContactPage.tsx · ContactForm.tsx · content.ts · contact.css
-    Legal/       Privacy + Terms placeholders
+    Legal/       Privacy + Terms placeholders, and how to delete an account (/account/delete)
     NotFound/    404 page
 ```
 
@@ -108,7 +108,16 @@ serve the home page's text at every address and undo the per-page search work):
 | `/contact` | `/contact/index.html` | Rewrite |
 | `/privacy` | `/privacy/index.html` | Rewrite |
 | `/terms` | `/terms/index.html` | Rewrite |
+| `/account/delete` | `/account/delete/index.html` | Rewrite |
 | `/*` | `/404.html` | Rewrite |
 
 Real files (images, videos, `sitemap.xml`, `llms.txt`…) are always served as they are; Render
 only applies these rules where no file exists. A new page needs its own rewrite line here.
+
+Headers: add `/.well-known/apple-app-site-association` with `Content-Type: application/json`.
+
+## App links
+
+The store apps open school links only once this site serves two small files under
+`/.well-known/`. They are built from `APP_LINK_*` environment variables and are not published
+until those are set. See [the app links guide](docs/app-links.md).
