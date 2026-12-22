@@ -1,6 +1,6 @@
 import { useState, type ChangeEvent, type CSSProperties, type FormEvent } from "react";
 import { track } from "../../lib/analytics";
-import { sendContactEmail } from "../../lib/emailjs";
+import { sendBookingReply, sendContactEmail } from "../../lib/emailjs";
 import { COMPANY } from "../../components/navigation";
 import { ArrowIcon, Icon } from "../../components/shared/icons";
 import { BRANCH_OPTIONS, MESSAGE_MAX_LENGTH, REASONS, ROLE_OPTIONS, SUCCESS } from "./content";
@@ -80,6 +80,7 @@ export default function ContactForm() {
     setStatus("sending");
     try {
       await sendContactEmail({ ...values, name: `${values.firstName} ${values.lastName}`.trim() });
+      if (values.reason === "Demo") void sendBookingReply(values.email, values.firstName);
       setStatus("sent");
       track("Demo request sent", { reason: values.reason });
     } catch (error) {
